@@ -16,6 +16,7 @@
 #main p, #main li { color: #5b6467; font-weight: 400; }
 #main p strong, #main li strong { color: #1f3d4d; font-weight: 900; }
 #main .special p { text-align: center; }
+#main header.special h2 strong { display: block; }
 #main .project-links a, #main .case p a { color: #1f7a8c; }
 .project-links a { margin: 0 0.75em; font-weight: 400; }
 .case .case-image { display: block; width: 100%; height: auto; margin: 0 0 2.5em 0; }
