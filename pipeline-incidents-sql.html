@@ -49,7 +49,7 @@
 							<li><strong>Throughput and capacity:</strong> 5,261 monthly rows for Keystone, Trans Mountain and Enbridge.</li>
 						</ul>
 						<h3>The SQL problem</h3>
-						<p>The tables were never designed to be joined. NGTL alone has 493 incidents and 381 damage reports, so joining raw rows would pair every incident with every report: 187,833 rows, and every count wrong. We counted each table inside its own subquery first, then joined the totals on the shared column (pipeline group, province or year).</p>
+						<p>The tables were never designed to be joined. NGTL alone has 493 incidents and 381 damage reports, so joining raw rows would pair every incident with every report: 187,833 rows, and every count wrong. We counted each table inside its own subquery first, then joined the totals on the shared column (pipeline group, province or year). The queries and notebook are <a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql">on GitHub</a>.</p>
 						<h3>What we found</h3>
 						<ul class="plain">
 							<li><strong>Digging and incidents rise together.</strong> Across pipeline groups, from 2020 onward, the correlation is 0.49.</li>
