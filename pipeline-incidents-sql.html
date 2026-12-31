@@ -27,7 +27,7 @@
 
 			<header id="header">
 				<h1 id="logo"><a href="index.html">Kashif Shafi</a></h1>
-				<nav id="nav"><ul><li><a href="index.html#projects">All projects</a></li></ul></nav>
+				<nav id="nav"><ul><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#skills">Skills</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#education">Education</a></li><li><a href="index.html#contact">Contact</a></li><li><a href="Kashif-Shafi-Resume.pdf">Resume</a></li></ul></nav>
 			</header>
 
 			<article id="main">
@@ -35,6 +35,7 @@
 					<span class="icon solid fa-database"></span>
 					<h2>Pipeline Incident Patterns in <strong>Canada</strong></h2>
 					<p>What is associated with pipeline incidents? Three public datasets, one MySQL database.</p>
+					<ul class="files"><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql"><span class="icon brands fa-github"></span> Code</a></li><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql/blob/main/pipeline_incident_patterns.ipynb"><span class="icon solid fa-book"></span> Notebook</a></li><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql/tree/main/sql"><span class="icon solid fa-database"></span> SQL queries</a></li><li><a href="https://open.canada.ca/data/en/dataset/fd17f08f-f14d-433f-91df-c90a34e1e9a6"><span class="icon solid fa-table"></span> Data source</a></li></ul>
 				</header>
 				<section class="wrapper style4 container case">
 					<div class="content">
@@ -56,23 +57,31 @@
 							<li><strong>Fuller pipelines did not have more incidents.</strong> At Enbridge and Keystone, fuller years had fewer incidents. At Trans Mountain there was no pattern: it ran close to full throughout while incidents climbed from 2 in 2018 to 68 in 2023, and most of those from 2019 to 2023 were reported during construction.</li>
 							<li><strong>Incidents are concentrated.</strong> Alberta and British Columbia account for about 64% of them.</li>
 						</ul>
+						<div class="figs"><figure><img src="images/sql-digging.png" alt="Scatter chart of damage reports against incidents, one dot per pipeline group" /><figcaption>Each dot is a pipeline group, 2020 onward.</figcaption></figure><figure><img src="images/sql-provinces.png" alt="Bar chart of incidents and damage reports by province" /><figcaption>Incidents and damage reports by province.</figcaption></figure></div>
 						<h3>Limits</h3>
 						<p>About half of the damage reports have no event date, 2026 is a partial year, the utilization comparison covers three pipelines, and these are associations, not proof of cause. The utilization results were run after the course, on the regulator's files as published in December 2026.</p>
 						<p class="credit">Group project for DATA 604, Master of Data Science and Analytics, University of Calgary, with Regan Todd and Naveen Anend. Tools: MySQL, Python (pandas).</p>
+						<p class="back"><a href="index.html#projects" class="button small">All projects</a></p>
 					</div>
 				</section>
 			</article>
 
 			<section id="cta">
-				<header>
+				<header id="contact">
 					<h2>Interested in <strong>collaborating</strong>?</h2>
 					<p>I'm open to part-time roles and Summer 2027 internships in energy analytics, data science and AI.</p>
 				</header>
 				<footer>
 					<ul class="buttons">
 						<li><a href="mailto:kashif.shafi@ucalgary.ca" class="button primary">Email Me</a></li>
+						<li><a href="Kashif-Shafi-Resume.pdf" class="button">Resume</a></li>
 						<li><a href="https://www.linkedin.com/in/kashif-shafi" class="button">LinkedIn</a></li>
 						<li><a href="https://github.com/kashifshafi99" class="button">GitHub</a></li>
+					</ul>
+					<ul class="contact-lines">
+						<li><span class="icon solid fa-envelope"></span> <a href="mailto:kashif.shafi@ucalgary.ca">kashif.shafi@ucalgary.ca</a></li>
+						<li><span class="icon brands fa-linkedin-in"></span> <a href="https://www.linkedin.com/in/kashif-shafi">linkedin.com/in/kashif-shafi</a></li>
+						<li><span class="icon brands fa-github"></span> <a href="https://github.com/kashifshafi99">github.com/kashifshafi99</a></li>
 					</ul>
 				</footer>
 			</section>
