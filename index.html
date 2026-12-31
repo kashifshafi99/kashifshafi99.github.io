@@ -1,213 +1,73 @@
-<!DOCTYPE HTML>
-<!--
-	Twenty by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<title>Kashif Shafi | Data Science for Energy, Business and Consulting</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="Projects in energy (pump failure prediction, pipeline safety) and healthcare (breast cancer detection)." />
-		<meta property="og:type" content="website" />
-		<meta property="og:title" content="Kashif Shafi | Data Science for Energy, Business and Consulting" />
-		<meta property="og:description" content="Projects in energy (pump failure prediction, pipeline safety) and healthcare (breast cancer detection)." />
-		<meta property="og:url" content="https://kashifshafi99.github.io/" />
-		<meta property="og:image" content="https://kashifshafi99.github.io/images/portfolio-card-industries.png" />
-		<meta property="og:image:width" content="2400" />
-		<meta property="og:image:height" content="1260" />
-		<meta name="twitter:card" content="summary_large_image" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/custom.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="index is-preload">
-		<div id="page-wrapper">
-
-			<header id="header" class="alt">
-				<h1 id="logo"><a href="index.html">Kashif Shafi</a></h1>
-				<nav id="nav"><ul><li><a href="#projects" class="scrolly">Projects</a></li><li><a href="#skills" class="scrolly">Skills</a></li><li><a href="#experience" class="scrolly">Experience</a></li><li><a href="#education" class="scrolly">Education</a></li><li><a href="#contact" class="scrolly">Contact</a></li><li><a href="Kashif-Shafi-Resume.pdf">Resume</a></li></ul></nav>
-			</header>
-
-			<section id="banner">
-				<div class="inner">
-					<header>
-						<h1>Kashif Shafi</h1>
-					</header>
-					<p class="role">Data Science &amp; Analytics</p>
-					<p><em>Turning data into actionable insights and smarter decisions.</em></p>
-					<footer>
-						<ul class="buttons stacked">
-							<li><a href="#main" class="button fit scrolly">Tell Me More</a></li>
-						</ul>
-					</footer>
-				</div>
-			</section>
-
-			<article id="main">
-				<header class="special container">
-					<span class="icon solid fa-chart-bar"></span>
-					<h2><strong>Data science, machine learning and analytics</strong> for energy, business and consulting.</h2>
-					<p>
-						I'm a <strong>Master of Data Science and Analytics</strong> student at the <strong>University of Calgary</strong>, specializing in Data Science. I will also be attending classes in Financial and Energy Markets Data Modelling to build my knowledge of the energy sector. My projects work with real energy data, from predicting pump failures on heavy-oil wells to analyzing pipeline incidents across Canada. I bring a finance background from my undergraduate, then two years experience of financial and sales reporting, mostly in Power BI. I work in Python, SQL, R and Power BI.
-					</p>
-				</header>
-
-				<section class="container"><ul class="stats"><li><a href="pump-failure.html"><strong>55%</strong><span>of the wells my team's model ranked highest each week failed within 30 days</span></a></li><li><a href="pipeline-risk.html"><strong>0.84</strong><span>ROC-AUC scoring which pipeline incidents become significant</span></a></li><li><a href="pipeline-incidents-sql.html"><strong>2,034</strong><span>pipeline incidents analyzed in SQL with two more datasets</span></a></li><li><a href="breast-cancer.html"><strong>39 of 42</strong><span>malignant tumours caught on unseen data</span></a></li></ul></section>
-
-				<section class="wrapper style3 container special" id="projects">
-					<header class="major">
-						<h2>Explore My <strong>Energy and Data Science Projects</strong></h2>
-					</header>
-							<div class="row">
-								<div class="col-6 col-12-narrower">
-									<section>
-										<a href="pump-failure.html" class="image featured"><img src="images/datathon.png" alt="The Pump Failure Early Warning app: a risk map of wells and a weekly visit list" class="project-image" /></a>
-										<header>
-											<h3><a href="pump-failure.html">Pump Failure Early Warning using Python</a></h3>
-										</header>
-										<p>Finalist at the DSMLC Datathon 2026, with Team Neurons. A LightGBM model ranks heavy-oil wells by failure risk each week. In back-testing, <strong>55%</strong> of its weekly top 25 failed within 4 to 30 days, against 12% for a random pick.</p>
-										<p class="report"><a href="pump-failure.html" class="button small">Read the report</a></p>
-										<ul class="files"><li><a href="https://github.com/5uhayb/UofCDatathon"><span class="icon brands fa-github"></span> Code</a></li><li><a href="https://github.com/5uhayb/UofCDatathon/blob/main/slides.pdf"><span class="icon solid fa-file-powerpoint"></span> Slides</a></li><li><a href="https://youtu.be/mdk4CIaa69U"><span class="icon solid fa-play"></span> Video</a></li></ul>
-									</section>
-								</div>
-								<div class="col-6 col-12-narrower">
-									<section>
-										<a href="pipeline-incidents-sql.html" class="image featured"><img src="images/sql.png" alt="Three regulator tables summarized separately in SQL, then joined on shared columns" class="project-image" /></a>
-										<header>
-											<h3><a href="pipeline-incidents-sql.html">Pipeline Incident Patterns in Canada using SQL</a></h3>
-										</header>
-										<p>Combined three Canada Energy Regulator datasets in one MySQL database to see what is associated with pipeline incidents. Across companies, digging reports and incidents rose together (<strong>correlation 0.49</strong>). Group course project.</p>
-										<p class="report"><a href="pipeline-incidents-sql.html" class="button small">Read the report</a></p>
-										<ul class="files"><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql"><span class="icon brands fa-github"></span> Code</a></li><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql/blob/main/pipeline_incident_patterns.ipynb"><span class="icon solid fa-book"></span> Notebook</a></li><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql/tree/main/sql"><span class="icon solid fa-database"></span> SQL queries</a></li></ul>
-									</section>
-								</div>
-							</div>
-							<div class="row">
-								<div class="col-6 col-12-narrower">
-									<section>
-										<a href="pipeline-risk.html" class="image featured"><img src="images/pipeline-risk.png" alt="The Canadian Pipeline Incidents dashboard" class="project-image" /></a>
-										<header>
-											<h3><a href="pipeline-risk.html">Pipeline Incident Risk Scoring using Python</a></h3>
-										</header>
-										<p>Trained a random forest that scores pipeline incidents by their risk of becoming significant (<strong>test ROC-AUC 0.84</strong>), with a focus on Alberta, and built a live dashboard that refreshes every week.</p>
-										<p class="report"><a href="pipeline-risk.html" class="button small">Read the report</a></p>
-										<ul class="files"><li><a href="https://github.com/kashifshafi99/alberta-pipeline-risk-ml"><span class="icon brands fa-github"></span> Code</a></li><li><a href="https://github.com/kashifshafi99/alberta-pipeline-risk-ml/blob/main/pipeline_incident_risk_model.ipynb"><span class="icon solid fa-book"></span> Notebook</a></li><li><a href="https://kashifshafi99.github.io/alberta-pipeline-risk-ml/"><span class="icon solid fa-chart-bar"></span> Live dashboard</a></li></ul>
-									</section>
-								</div>
-								<div class="col-6 col-12-narrower">
-									<section>
-										<a href="breast-cancer.html" class="image featured"><img src="images/breast-cancer.png" alt="42 dots, one per malignant tumour in the test set: 39 caught, 3 missed" class="project-image" /></a>
-										<header>
-											<h3><a href="breast-cancer.html">Breast Cancer Classifier using Python</a></h3>
-										</header>
-										<p>Built a logistic regression model that flags likely-malignant breast masses from cell-nucleus measurements. On unseen data it caught <strong>39 of 42</strong> malignant tumours, with 93% accuracy against a 63% baseline. Group course project.</p>
-										<p class="report"><a href="breast-cancer.html" class="button small">Read the report</a></p>
-										<ul class="files"><li><a href="https://github.com/kashifshafi99/breast-cancer-classifier"><span class="icon brands fa-github"></span> Code</a></li><li><a href="https://github.com/kashifshafi99/breast-cancer-classifier/blob/main/breast_cancer_logistic_regression.ipynb"><span class="icon solid fa-book"></span> Notebook</a></li></ul>
-									</section>
-								</div>
-							</div>
-				</section>
-
-				<section class="wrapper style3 container special" id="skills">
-					<header class="major">
-						<h2>Skills and <strong>Where I Used Them</strong></h2>
-					</header>
-					<div class="row">
-							<div class="col-4 col-6-narrower col-12-mobile"><section class="skill">
-								<span class="icon solid fa-code"></span>
-								<h3>Programming</h3>
-								<ul class="chips"><li>Python</li><li>SQL</li><li>R</li><li>pandas</li><li>DAX</li></ul>
-								<p>Python in all four projects, SQL in <a href="pipeline-incidents-sql.html">pipeline incidents</a>.</p>
-							</section></div>
-							<div class="col-4 col-6-narrower col-12-mobile"><section class="skill">
-								<span class="icon solid fa-cogs"></span>
-								<h3>Machine Learning</h3>
-								<ul class="chips"><li>scikit-learn</li><li>LightGBM</li><li>Random forest</li><li>Logistic regression</li><li>Cross-validation</li></ul>
-								<p>Used in <a href="pump-failure.html">pump failure</a>, <a href="pipeline-risk.html">pipeline risk</a> and <a href="breast-cancer.html">breast cancer</a>.</p>
-							</section></div>
-							<div class="col-4 col-6-narrower col-12-mobile"><section class="skill">
-								<span class="icon solid fa-chart-line"></span>
-								<h3>Statistics</h3>
-								<ul class="chips"><li>Statistical inference</li><li>Bootstrapping</li><li>Correlation</li><li>Model evaluation</li></ul>
-								<p>Used in <a href="pump-failure.html">pump failure</a> and <a href="pipeline-incidents-sql.html">pipeline incidents</a>.</p>
-							</section></div>
-							<div class="col-4 col-6-narrower col-12-mobile"><section class="skill">
-								<span class="icon solid fa-chart-pie"></span>
-								<h3>Visualization and BI</h3>
-								<ul class="chips"><li>Power BI</li><li>Power Query (M)</li><li>matplotlib</li><li>seaborn</li><li>Streamlit</li><li>React</li></ul>
-								<p>Power BI in two years of reporting, a live dashboard in <a href="pipeline-risk.html">pipeline risk</a>.</p>
-							</section></div>
-							<div class="col-4 col-6-narrower col-12-mobile"><section class="skill">
-								<span class="icon solid fa-database"></span>
-								<h3>Data Preparation</h3>
-								<ul class="chips"><li>MySQL</li><li>Data modelling</li><li>Data cleaning</li><li>Excel</li><li>SAP</li></ul>
-								<p>Three regulator datasets combined in <a href="pipeline-incidents-sql.html">pipeline incidents</a>.</p>
-							</section></div>
-							<div class="col-4 col-6-narrower col-12-mobile"><section class="skill">
-								<span class="icon solid fa-industry"></span>
-								<h3>Industry Knowledge</h3>
-								<ul class="chips"><li>Pipeline safety</li><li>Heavy-oil wells</li><li>Financial reporting</li><li>Sales analysis</li><li>Risk analysis</li></ul>
-								<p>From energy projects, a finance degree and work experience.</p>
-							</section></div>
-					</div>
-				</section>
-
-				<section class="wrapper style4 container timeline" id="experience">
-					<header class="major"><h2>Work <strong>Experience</strong></h2></header>
-					<ul class="tl">
-							<li><span class="when">Apr 2024 – Oct 2025</span><div><h3>Finance Executive</h3><p class="org">Herbion International Inc.</p><ul class="plain"><li>Built <strong>Power BI</strong> dashboards for the balance sheet, cash flow, receivables, KPIs and profitability, using DAX and data modelling.</li><li>Automated group profit and loss and balance sheet reporting, and built forecasts for the leadership team.</li><li>Brought data from SAP, 1C and Excel into one view with Power Query and M.</li></ul></div></li>
-							<li><span class="when">Nov 2023 – Mar 2024</span><div><h3>Project Manager, Sales Capability and Distribution Strategy</h3><p class="org">Tapal Tea LLC</p><ul class="plain"><li>Managed the development and rollout of an app for territory, zonal and regional sales managers, covering shop capture, trade visits and competitor information.</li><li>Used Power BI and Excel dashboards to find cities with stock shortages and recommend where to increase stock.</li><li>Organized an advanced Excel and Power BI workshop for <strong>40 zonal managers</strong>.</li></ul></div></li>
-							<li><span class="when">Aug 2022 – Dec 2022</span><div><h3>Teaching Assistant, Auditing and Assurance</h3><p class="org">Institute of Business Administration</p></div></li>
-					</ul>
-					<p class="center"><a href="Kashif-Shafi-Resume.pdf" class="button small">Open my resume (PDF)</a></p>
-				</section>
-
-				<section class="wrapper style4 container timeline" id="education">
-					<header class="major"><h2>Education and <strong>Certificates</strong></h2></header>
-					<ul class="tl">
-							<li><span class="when">Sep 2026 – Present</span><div><h3>Master of Data Science and Analytics</h3><p class="org">University of Calgary</p><ul class="plain"><li>Specialization in Data Science.</li><li>Professional Graduate Internship Program: available for an internship in <strong>Summer 2027</strong>.</li><li>Coursework: Statistical Modelling with Data, Data at Scale, Data and Visualization, Statistical Data Analysis.</li></ul></div></li>
-							<li><span class="when">Aug 2019 – May 2023</span><div><h3>Bachelor of Science, Accounting and Finance</h3><p class="org">Institute of Business Administration (IBA)</p></div></li>
-						<li><span class="when">2023 – 2024</span><div><h3>Certificates</h3><ul class="plain certs"><li>Harnessing the Power of Data with Power BI <em>Microsoft, 2024</em></li><li>Preparing Data for Analysis with Microsoft Excel <em>Microsoft, 2024</em></li><li>Excel Skills for Business Specialization <em>Macquarie University, Coursera, 2023</em></li><li>Google Data Analytics Professional Certificate, courses 1 and 2 of 8 <em>Coursera, 2023</em></li></ul><p><a href="https://www.linkedin.com/in/kashif-shafi/details/certifications/">See the credentials on LinkedIn</a></p></div></li>
-					</ul>
-				</section>
-			</article>
-
-			<section id="cta">
-				<header id="contact">
-					<h2>Interested in <strong>collaborating</strong>?</h2>
-					<p>I'm open to part-time roles and Summer 2027 internships in energy analytics, data science and AI.</p>
-				</header>
-				<footer>
-					<ul class="buttons">
-						<li><a href="mailto:kashif.shafi@ucalgary.ca" class="button primary">Email Me</a></li>
-						<li><a href="Kashif-Shafi-Resume.pdf" class="button">Resume</a></li>
-						<li><a href="https://www.linkedin.com/in/kashif-shafi" class="button">LinkedIn</a></li>
-						<li><a href="https://github.com/kashifshafi99" class="button">GitHub</a></li>
-					</ul>
-					<ul class="contact-lines">
-						<li><span class="icon solid fa-envelope"></span> <a href="mailto:kashif.shafi@ucalgary.ca">kashif.shafi@ucalgary.ca</a></li>
-						<li><span class="icon brands fa-linkedin-in"></span> <a href="https://www.linkedin.com/in/kashif-shafi">linkedin.com/in/kashif-shafi</a></li>
-						<li><span class="icon brands fa-github"></span> <a href="https://github.com/kashifshafi99">github.com/kashifshafi99</a></li>
-					</ul>
-				</footer>
-			</section>
-
-			<footer id="footer">
-				<ul class="copyright">
-					<li>&copy; Kashif Shafi</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
-				</ul>
-			</footer>
-		</div>
-
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.dropotron.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-	</body>
+<head>
+<meta charset="utf-8">
+<title>Kashif Shafi | Data Science for Energy, Business and Consulting</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Projects in energy (pump failure prediction, pipeline safety) and healthcare (breast cancer detection).">
+<meta name="theme-color" content="#0d2c37">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kashif Shafi | Data Science for Energy, Business and Consulting">
+<meta property="og:description" content="Projects in energy (pump failure prediction, pipeline safety) and healthcare (breast cancer detection).">
+<meta property="og:url" content="https://kashifshafi99.github.io/">
+<meta property="og:image" content="https://kashifshafi99.github.io/images/portfolio-card-industries.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top">
+<div class="hero"><header class="top"><a class="me" href="#top">Kashif Shafi</a><nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="cv" href="Kashif-Shafi-Resume.pdf">Resume</a></nav></header>
+<div class="band"><div class="in"><h1>Kashif Shafi</h1><p class="role">Data Science &amp; Analytics</p><p class="tag">Turning data into actionable insights and smarter decisions.</p>
+<p class="acts"><a class="btn" href="#projects">See my projects</a><a class="btn line" href="Kashif-Shafi-Resume.pdf">Open my resume</a></p>
+<div class="chart"><canvas id="field" role="img" aria-label="Dot chart of 2,018 pipeline incidents in Canada by year, 2008 to 2026. 359 were significant. The highest year was 2017, with 173."></canvas></div>
+<p class="cap" id="read">Each dot is one pipeline incident in Canada, 2008 to June 2026. The orange ones were significant.</p></div></div></div>
+<main>
+<section class="band about"><div class="in"><h2>Data science, machine learning and analytics for energy, business and consulting.</h2><p>I'm a <strong>Master of Data Science and Analytics</strong> student at the <strong>University of Calgary</strong>, specializing in Data Science. I will also be attending classes in Financial and Energy Markets Data Modelling to build my knowledge of the energy sector. My projects work with real energy data, from predicting pump failures on heavy-oil wells to analyzing pipeline incidents across Canada. I bring a finance background from my undergraduate, then two years experience of financial and sales reporting, mostly in Power BI. I work in Python, SQL, R and Power BI.</p></div></section>
+<section id="projects"><h2 class="sr">Projects</h2>
+<article class="band proj pump"><div class="in">
+<div class="txt"><p class="field">Energy, heavy oil</p><h3><a href="pump-failure.html">Pump Failure Early Warning using Python</a></h3><p class="d">Finalist at the DSMLC Datathon 2026, with Team Neurons. A LightGBM model ranks heavy-oil wells by failure risk each week. In back-testing, <strong>55%</strong> of its weekly top 25 failed within 4 to 30 days, against 12% for a random pick.</p>
+<a class="btn" href="pump-failure.html">Read the report</a><ul class="files"><li><a href="https://github.com/5uhayb/UofCDatathon">Code</a></li><li><a href="https://github.com/5uhayb/UofCDatathon/blob/main/slides.pdf">Slides</a></li><li><a href="https://youtu.be/mdk4CIaa69U">Video</a></li></ul></div>
+<div class="viz pick"><figure><div class="dots" style="--c:5" role="img" aria-label="14 of 25 dots filled"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><b>14 of 25</b> wells picked by our model failed within 4 to 30 days</figcaption></figure><figure><div class="dots" style="--c:5" role="img" aria-label="3 of 25 dots filled"><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><b>3 of 25</b> wells picked at random failed in the same time</figcaption></figure><p class="note">Each circle is a well on the weekly list. Averages over 38 test weeks, rounded to whole wells.</p></div></div></article>
+<article class="band proj sql"><div class="in">
+<div class="txt"><p class="field">Energy, pipeline safety</p><h3><a href="pipeline-incidents-sql.html">Pipeline Incident Patterns in Canada using SQL</a></h3><p class="d">Combined three Canada Energy Regulator datasets in one MySQL database to see what is associated with pipeline incidents. Across companies, digging reports and incidents rose together (<strong>correlation 0.49</strong>). Group course project.</p>
+<a class="btn" href="pipeline-incidents-sql.html">Read the report</a><ul class="files"><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql">Code</a></li><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql/blob/main/pipeline_incident_patterns.ipynb">Notebook</a></li><li><a href="https://github.com/kashifshafi99/canada-pipeline-incidents-sql/tree/main/sql">SQL queries</a></li></ul></div>
+<div class="viz fly"><div class="fh"><b>Incidents</b><b>Damage reports</b></div><div class="fr"><span class="l"><em>713</em><i style="--v:0.6429"></i></span><span class="n">Alberta</span><span class="r"><i style="--v:0.6195"></i><em>687</em></span></div><div class="fr"><span class="l"><em>580</em><i style="--v:0.5230"></i></span><span class="n">British Columbia</span><span class="r"><i style="--v:0.9729"></i><em>1,079</em></span></div><div class="fr"><span class="l"><em>264</em><i style="--v:0.2381"></i></span><span class="n">Ontario</span><span class="r"><i style="--v:1.0000"></i><em>1,109</em></span></div><div class="fr"><span class="l"><em>180</em><i style="--v:0.1623"></i></span><span class="n">Saskatchewan</span><span class="r"><i style="--v:0.1659"></i><em>184</em></span></div><div class="fr"><span class="l"><em>105</em><i style="--v:0.0947"></i></span><span class="n">New Brunswick</span><span class="r"><i style="--v:0.0325"></i><em>36</em></span></div><div class="fr"><span class="l"><em>85</em><i style="--v:0.0766"></i></span><span class="n">Manitoba</span><span class="r"><i style="--v:0.0748"></i><em>83</em></span></div><div class="fr"><span class="l"><em>71</em><i style="--v:0.0640"></i></span><span class="n">Quebec</span><span class="r"><i style="--v:0.6393"></i><em>709</em></span></div><p class="note">Seven provinces with the most incidents, since 2008. Many damage reports have no date, so the two sides may cover different years.</p></div></div></article>
+<article class="band proj risk"><div class="in">
+<div class="txt"><p class="field">Energy, pipeline safety</p><h3><a href="pipeline-risk.html">Pipeline Incident Risk Scoring using Python</a></h3><p class="d">Trained a random forest that scores pipeline incidents by their risk of becoming significant (<strong>test ROC-AUC 0.84</strong>), with a focus on Alberta, and built a live dashboard that refreshes every week.</p>
+<a class="btn" href="pipeline-risk.html">Read the report</a><ul class="files"><li><a href="https://kashifshafi99.github.io/alberta-pipeline-risk-ml/">Live dashboard</a></li><li><a href="https://github.com/kashifshafi99/alberta-pipeline-risk-ml">Code</a></li><li><a href="https://github.com/kashifshafi99/alberta-pipeline-risk-ml/blob/main/pipeline_incident_risk_model.ipynb">Notebook</a></li></ul></div>
+<div class="viz dash"><a href="https://kashifshafi99.github.io/alberta-pipeline-risk-ml/" class="win"><span class="bar"><i></i><i></i><i></i></span><img src="images/pipeline-risk.png" alt="The Canadian Pipeline Incidents dashboard, with key figures and incidents per year" width="960" height="500"></a><div class="bands"><p>How often Alberta incidents turned out significant, by the score the model gave them</p><div><span>Low score</span><span class="t"><i style="width:9%"></i></span><b>2%</b></div><div><span>Medium score</span><span class="t"><i style="width:39%"></i></span><b>9%</b></div><div><span>High score</span><span class="t"><i style="width:100%"></i></span><b>23%</b></div></div></div></div></article>
+<article class="band proj bc"><div class="in">
+<div class="txt"><p class="field">Healthcare</p><h3><a href="breast-cancer.html">Breast Cancer Classifier using Python</a></h3><p class="d">Built a logistic regression model that flags likely-malignant breast masses from cell-nucleus measurements. On unseen data it caught <strong>39 of 42</strong> malignant tumours, with 93% accuracy against a 63% baseline. Group course project.</p>
+<a class="btn" href="breast-cancer.html">Read the report</a><ul class="files"><li><a href="https://github.com/kashifshafi99/breast-cancer-classifier">Code</a></li><li><a href="https://github.com/kashifshafi99/breast-cancer-classifier/blob/main/breast_cancer_logistic_regression.ipynb">Notebook</a></li><li><a href="https://doi.org/10.24432/C5DW2B">Data source</a></li></ul></div>
+<div class="viz cells"><div class="dots" style="--c:7" role="img" aria-label="42 circles, 39 filled and 3 open"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i></div><p class="note">Each circle is a malignant tumour the model had never seen. It caught 39. The 3 open circles were missed.</p></div></div></article>
+</section>
+<section class="band skills" id="skills"><div class="in"><div class="sh"><h2>Skills, and where I used them</h2><p>Each mark is a project, course or job where I put the skill to work.</p></div><table class="mx"><thead><tr><th></th><th scope="col"><span>Pump failure</span></th><th scope="col"><span>Pipeline SQL</span></th><th scope="col"><span>Risk scoring</span></th><th scope="col"><span>Breast cancer</span></th><th scope="col"><span>Coursework</span></th><th scope="col"><span>Work</span></th></tr></thead><tbody><tr class="g"><th colspan="7" scope="colgroup">Programming</th></tr><tr><th scope="row">Python</th><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td></tr><tr><th scope="row">SQL</th><td></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">R</th><td></td><td></td><td></td><td></td><td><i></i><span class=sr>Yes</span></td><td></td></tr></tbody><tbody><tr class="g"><th colspan="7" scope="colgroup">Data work</th></tr><tr><th scope="row">pandas</th><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td></tr><tr><th scope="row">MySQL</th><td></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Data modelling</th><td></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td><td></td><td><i></i><span class=sr>Yes</span></td></tr><tr><th scope="row">Excel, SAP</th><td></td><td></td><td></td><td></td><td></td><td><i></i><span class=sr>Yes</span></td></tr></tbody><tbody><tr class="g"><th colspan="7" scope="colgroup">Machine learning</th></tr><tr><th scope="row">scikit-learn</th><td><i></i><span class=sr>Yes</span></td><td></td><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td></tr><tr><th scope="row">LightGBM</th><td><i></i><span class=sr>Yes</span></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Random forest</th><td></td><td></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td><td></td></tr><tr><th scope="row">Logistic regression</th><td><i></i><span class=sr>Yes</span></td><td></td><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td></tr></tbody><tbody><tr class="g"><th colspan="7" scope="colgroup">Statistics</th></tr><tr><th scope="row">Correlation</th><td></td><td><i></i><span class=sr>Yes</span></td><td></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td></tr><tr><th scope="row">Bootstrapping</th><td><i></i><span class=sr>Yes</span></td><td></td><td></td><td></td><td><i></i><span class=sr>Yes</span></td><td></td></tr><tr><th scope="row">Statistical inference</th><td></td><td></td><td></td><td></td><td><i></i><span class=sr>Yes</span></td><td></td></tr></tbody><tbody><tr class="g"><th colspan="7" scope="colgroup">Dashboards and charts</th></tr><tr><th scope="row">Power BI, DAX, Power Query</th><td></td><td></td><td></td><td></td><td></td><td><i></i><span class=sr>Yes</span></td></tr><tr><th scope="row">Streamlit</th><td><i></i><span class=sr>Yes</span></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">React</th><td></td><td></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td><td></td></tr><tr><th scope="row">matplotlib, seaborn</th><td></td><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td><i></i><span class=sr>Yes</span></td><td></td><td></td></tr></tbody></table></div></section>
+<section class="band exp" id="experience"><div class="in"><h2>Experience and education</h2><div class="time" aria-hidden="true"><div class="e"><i style="left:1.1%;width:51.2%"></i><span style="left:53.3%">BSc, Accounting and Finance</span></div><div class="w"><i style="left:41.1%;width:5.6%"></i><span style="left:47.7%">Teaching Assistant</span></div><div class="w end"><i style="left:57.7%;width:5.6%"></i><span style="right:43.3%">Tapal Tea</span></div><div class="w end"><i style="left:63.3%;width:21.1%"></i><span style="right:37.7%">Herbion International</span></div><div class="e end"><i style="left:95.6%;width:4.4%"></i><span style="right:5.4%">Master of Data Science and Analytics</span></div><div class="yrs"><b style="left:6.7%">2020</b><b style="left:20.0%">2021</b><b style="left:33.3%">2022</b><b style="left:46.7%">2023</b><b style="left:60.0%">2024</b><b style="left:73.3%">2025</b><b style="left:86.7%">2026</b></div></div>
+<div class="two"><div><h2 class="s">Work</h2><ul class="jobs"><li><h3>Finance Executive</h3><p class="org">Herbion International Inc. <span>Apr 2024 – Oct 2025</span></p><ul><li>Built <strong>Power BI</strong> dashboards for the balance sheet, cash flow, receivables, KPIs and profitability, using DAX and data modelling.</li><li>Automated group profit and loss and balance sheet reporting, and built forecasts for the leadership team.</li><li>Brought data from SAP, 1C and Excel into one view with Power Query and M.</li></ul></li><li><h3>Project Manager, Sales Capability and Distribution Strategy</h3><p class="org">Tapal Tea LLC <span>Nov 2023 – Mar 2024</span></p><ul><li>Managed the development and rollout of an app for territory, zonal and regional sales managers, covering shop capture, trade visits and competitor information.</li><li>Used Power BI and Excel dashboards to find cities with stock shortages and recommend where to increase stock.</li><li>Organized an advanced Excel and Power BI workshop for <strong>40 zonal managers</strong>.</li></ul></li><li><h3>Teaching Assistant, Auditing and Assurance</h3><p class="org">Institute of Business Administration <span>Aug – Dec 2022</span></p></li></ul></div><div id="education"><h2 class="s">Education</h2><ul class="jobs"><li><h3>Master of Data Science and Analytics</h3><p class="org">University of Calgary <span>Sep 2026 – Present</span></p><ul><li>Specialization in Data Science.</li><li>Professional Graduate Internship Program: available for an internship in <strong>Summer 2027</strong>.</li><li>Coursework: Statistical Modelling with Data, Data at Scale, Data and Visualization, Statistical Data Analysis.</li></ul></li><li><h3>Bachelor of Science, Accounting and Finance</h3><p class="org">Institute of Business Administration (IBA) <span>Aug 2019 – May 2023</span></p></li><li><h3>Certificates</h3><ul><li>Harnessing the Power of Data with Power BI, Microsoft, 2024</li><li>Preparing Data for Analysis with Microsoft Excel, Microsoft, 2024</li><li>Excel Skills for Business Specialization, Macquarie University on Coursera, 2023</li><li>Google Data Analytics Professional Certificate, courses 1 and 2 of 8, Coursera, 2023</li></ul><p><a href="https://www.linkedin.com/in/kashif-shafi/details/certifications/">See the credentials on LinkedIn</a></p></li></ul></div></div>
+<a class="btn" href="Kashif-Shafi-Resume.pdf">Open my resume</a></div></section>
+</main>
+<section class="band contact" id="contact"><div class="in">
+<h2>Interested in collaborating?</h2>
+<p>I'm open to part-time roles and Summer 2027 internships in energy analytics, data science and AI.</p>
+<a class="mail" href="mailto:kashif.shafi@ucalgary.ca">kashif.shafi@ucalgary.ca</a>
+<ul class="files"><li><a href="Kashif-Shafi-Resume.pdf">Resume (PDF)</a></li><li><a href="https://www.linkedin.com/in/kashif-shafi">LinkedIn</a></li><li><a href="https://github.com/kashifshafi99">GitHub</a></li></ul>
+<p class="end">© Kashif Shafi</p></div></section>
+<script>
+{const d=[[55,12],[85,18],[114,14],[103,10],[159,15],[127,9],[88,14],[118,22],[122,11],[173,23],[127,29],[68,10],[91,18],[141,29],[148,51],[133,45],[62,13],[68,12],[36,4]];
+const c=document.getElementById('field'),x=c.getContext('2d'),out=document.getElementById('read'),base=out.textContent,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,cw,per,p,sel=-1,t0=null;
+function size(){const r=devicePixelRatio||1;W=c.parentNode.clientWidth;cw=W/19;p=W<700?5.4:Math.min(11,cw/6.2);per=Math.max(2,Math.floor((cw-(W<700?3:9))/p));H=Math.ceil(173/per)*p+26;c.width=W*r;c.height=H*r;c.style.height=H+'px';x.setTransform(r,0,0,r,0,0)}
+function draw(k){x.clearRect(0,0,W,H);const f=getComputedStyle(c).fontFamily;x.textAlign='center';x.font='600 '+(W<700?11:13)+'px '+f;
+d.forEach(([n,s],i)=>{const x0=i*cw+(cw-per*p)/2,on=sel<0||sel==i;x.globalAlpha=on?1:.35;
+for(let j=0;j<n;j++){const row=Math.floor(j/per),q=Math.min(1,Math.max(0,k*1.9-i/19*.5-row/60));if(q<=0)continue;const e=1-(1-q)**3;
+x.fillStyle=j<s?'#ff7a45':'#5f9da3';x.beginPath();x.arc(x0+(j%per+.5)*p,H-26-(row+.5)*p-(1-e)*90,p*.4*e,0,7);x.fill()}
+if(W>=700||i%3==0){x.fillStyle='#c6dcdd';x.fillText(W<700?"'"+String(2008+i).slice(2):2008+i,i*cw+cw/2,H-6)}});x.globalAlpha=1}
+function run(t){t0??=t;const k=Math.min(1,(t-t0)/1500);draw(k);if(k<1)requestAnimationFrame(run)}
+function pick(e){const i=Math.floor((e.clientX-c.getBoundingClientRect().left)/cw);if(i<0||i>18||i==sel)return;sel=i;out.textContent=(2008+i)+(i==18?' (to June)':'')+': '+d[i][0]+' incidents, '+d[i][1]+' of them significant.';draw(1)}
+c.addEventListener('pointermove',pick);c.addEventListener('pointerdown',pick);c.addEventListener('pointerleave',()=>{sel=-1;out.textContent=base;draw(1)});
+size();calm?draw(1):requestAnimationFrame(run);addEventListener('resize',()=>{size();draw(1)});document.fonts?.ready.then(()=>{if(calm)draw(1)})}
+</script>
+</body>
 </html>
