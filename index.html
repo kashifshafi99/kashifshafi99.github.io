@@ -67,7 +67,7 @@ if(W>=700||i%3==0){x.fillStyle='#c6dcdd';x.fillText(W<700?"'"+String(2008+i).sli
 function run(t){t0??=t;const k=Math.min(1,(t-t0)/1500);draw(k);if(k<1)requestAnimationFrame(run)}
 function pick(e){const i=Math.floor((e.clientX-c.getBoundingClientRect().left)/cw);if(i<0||i>18||i==sel)return;sel=i;out.textContent=(2008+i)+(i==18?' (to June)':'')+': '+d[i][0]+' incidents, '+d[i][1]+' of them significant.';draw(1)}
 c.addEventListener('pointermove',pick);c.addEventListener('pointerdown',pick);c.addEventListener('pointerleave',()=>{sel=-1;out.textContent=base;draw(1)});
-size();calm?draw(1):requestAnimationFrame(run);addEventListener('resize',()=>{size();draw(1)});document.fonts?.ready.then(()=>{if(calm)draw(1)})}
+size();calm?draw(1):(requestAnimationFrame(run),setTimeout(()=>{t0=-1e9;draw(1)},2400));addEventListener('resize',()=>{size();draw(1)});document.fonts?.ready.then(()=>{if(calm)draw(1)})}
 </script>
 </body>
 </html>
