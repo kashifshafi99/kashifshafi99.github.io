@@ -18,9 +18,12 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body id="top">
-<div class="rep risk"><header class="top"><a class="me" href="index.html">Kashif Shafi</a><nav><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a><a class="cv" href="Kashif-Shafi-Resume.pdf">Resume</a></nav></header>
+<div class="rep risk"><header class="top"><a class="me" href="index.html">Kashif Shafi</a><nav><a href="index.html#experience">Experience</a><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a><a class="cv" href="Kashif-Shafi-Resume.pdf">Resume</a></nav></header>
 <div class="band"><div class="in"><div class="txt"><p class="field">Energy, pipeline safety</p><h1>Pipeline Incident Risk Scoring</h1><p class="d">Which pipeline incidents are likely to become serious?</p><ul class="files"><li><a href="https://kashifshafi99.github.io/alberta-pipeline-risk-ml/">Live dashboard</a></li><li><a href="https://github.com/kashifshafi99/alberta-pipeline-risk-ml">Code</a></li><li><a href="https://github.com/kashifshafi99/alberta-pipeline-risk-ml/blob/main/pipeline_incident_risk_model.ipynb">Notebook</a></li><li><a href="https://open.canada.ca/data/en/dataset/fd17f08f-f14d-433f-91df-c90a34e1e9a6">Data source</a></li></ul></div>
-<div class="viz dash"><a href="https://kashifshafi99.github.io/alberta-pipeline-risk-ml/" class="win"><span class="bar"><i></i><i></i><i></i></span><img src="images/pipeline-risk.png" alt="The Canadian Pipeline Incidents dashboard, with key figures and incidents per year" width="960" height="500"></a><div class="bands"><p>How often Alberta incidents turned out significant, by the score the model gave them</p><div><span>Low score</span><span class="t"><i style="width:9%"></i></span><b>2%</b></div><div><span>Medium score</span><span class="t"><i style="width:39%"></i></span><b>9%</b></div><div><span>High score</span><span class="t"><i style="width:100%"></i></span><b>23%</b></div></div></div></div></div></div>
+<div class="viz dash"><a href="https://kashifshafi99.github.io/alberta-pipeline-risk-ml/" class="win"><span class="bar"><i></i><i></i><i></i></span><img src="images/pipeline-risk.png" alt="The Canadian Pipeline Incidents dashboard, with key figures and incidents per year" width="960" height="500"></a><div class="bands"><p>How often Alberta incidents turned out significant, by the score the model gave them</p><div><span>Low score</span><span class="t"><i style="width:9%"></i></span><b>2%</b></div><div><span>Medium score</span><span class="t"><i style="width:39%"></i></span><b>9%</b></div><div><span>High score</span><span class="t"><i style="width:100%"></i></span><b>23%</b></div></div></div><div class="hist"><h3 class="ht">The data behind this project: 2,018 pipeline incidents in Canada</h3>
+<p>Each dot is one incident reported to the Canada Energy Regulator. The <b class="o">359 orange dots</b> were significant, meaning a death, serious injury, fire, explosion or major release. The model learns to tell which incidents end up orange.</p>
+<div class="chart"><canvas id="field" role="img" aria-label="Dot chart of 2,018 pipeline incidents in Canada by year, 2008 to 2026. 359 were significant. The highest year was 2017, with 173."></canvas></div>
+<p class="cap" id="read">January 2008 to June 2026. Point at or tap a year to see its numbers.</p></div></div></div></div>
 <main class="band body"><div class="in"><aside><nav aria-label="On this page"><a href="#the-question">The question</a><a href="#the-data">The data</a><a href="#the-approach">The approach</a><a href="#what-i-found">What I found</a><a href="#the-live-dashboard">The live dashboard</a><a href="#limits">Limits</a></nav></aside><div class="prose"><h2 id="the-question">The question</h2>
 <p>Some pipeline incidents turn into a fatality, serious injury, fire, explosion or major release. The regulator calls these significant. Can the cause and setting of an incident show which ones carry the most risk?</p>
 <h2 id="the-data">The data</h2>
@@ -43,5 +46,20 @@
 <a class="mail" href="mailto:kashif.shafi@ucalgary.ca">kashif.shafi@ucalgary.ca</a>
 <ul class="files"><li><a href="Kashif-Shafi-Resume.pdf">Resume (PDF)</a></li><li><a href="https://www.linkedin.com/in/kashif-shafi">LinkedIn</a></li><li><a href="https://github.com/kashifshafi99">GitHub</a></li></ul>
 <p class="end">© Kashif Shafi</p></div></section>
+<script>
+{const d=[[55,12],[85,18],[114,14],[103,10],[159,15],[127,9],[88,14],[118,22],[122,11],[173,23],[127,29],[68,10],[91,18],[141,29],[148,51],[133,45],[62,13],[68,12],[36,4]];
+const c=document.getElementById('field'),x=c.getContext('2d'),out=document.getElementById('read'),base=out.textContent,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,cw,per,p,sel=-1,t0=null;
+function size(){const r=devicePixelRatio||1;W=c.parentNode.clientWidth;cw=W/19;p=W<700?5.4:Math.min(11,cw/6.2);per=Math.max(2,Math.floor((cw-(W<700?3:9))/p));H=Math.ceil(173/per)*p+26;c.width=W*r;c.height=H*r;c.style.height=H+'px';x.setTransform(r,0,0,r,0,0)}
+function draw(k){x.clearRect(0,0,W,H);const f=getComputedStyle(c).fontFamily;x.textAlign='center';x.font='600 '+(W<700?11:13)+'px '+f;
+d.forEach(([n,s],i)=>{const x0=i*cw+(cw-per*p)/2,on=sel<0||sel==i;x.globalAlpha=on?1:.35;
+for(let j=0;j<n;j++){const row=Math.floor(j/per),q=Math.min(1,Math.max(0,k*1.9-i/19*.5-row/60));if(q<=0)continue;const e=1-(1-q)**3;
+x.fillStyle=j<s?'#ff7a45':'#86bfc2';x.beginPath();x.arc(x0+(j%per+.5)*p,H-26-(row+.5)*p-(1-e)*90,p*.4*e,0,7);x.fill()}
+if(W>=700||i%3==0){x.fillStyle='#d6e8e8';x.fillText(W<700?"'"+String(2008+i).slice(2):2008+i,i*cw+cw/2,H-6)}});x.globalAlpha=1}
+function run(t){t0??=t;const k=Math.min(1,(t-t0)/1500);draw(k);if(k<1)requestAnimationFrame(run)}
+function pick(e){const i=Math.floor((e.clientX-c.getBoundingClientRect().left)/cw);if(i<0||i>18||i==sel)return;sel=i;out.textContent=(2008+i)+(i==18?' (to June)':'')+': '+d[i][0]+' incidents, '+d[i][1]+' of them significant.';draw(1)}
+c.addEventListener('pointermove',pick);c.addEventListener('pointerdown',pick);c.addEventListener('pointerleave',()=>{sel=-1;out.textContent=base;draw(1)});
+size();draw(1);if(!calm){const seen=new IntersectionObserver(a=>{if(a[0].isIntersecting){seen.disconnect();requestAnimationFrame(run);setTimeout(()=>{t0=-1e9;draw(1)},2400)}},{threshold:.15});seen.observe(c)}addEventListener('resize',()=>{size();draw(1)});document.fonts?.ready.then(()=>draw(1))}
+</script>
 </body>
 </html>
