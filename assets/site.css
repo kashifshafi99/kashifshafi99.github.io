@@ -50,6 +50,7 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover
 .xp .time{margin:30px 0 38px}.xp .time i{background:#8fd0c5}.xp .time .w i{background:var(--slate)}.xp .yrs b{border-color:#e2d8c0;color:var(--soft)}.xp .org span{color:var(--soft)}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,3.6vw,52px)}.xp .jobs>li{border-color:#cfc3a6}.exp .three{margin-top:32px}
 .three .org span{display:block;margin-left:0}
+@media(min-width:861px){.work{grid-template-columns:1fr 1fr}.work>li:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;column-gap:clamp(24px,3.6vw,52px)}.work>li:last-child>ul{grid-area:1/2/3/3;margin-top:0}.work>li:last-child>ul li{margin-top:0}}
 .hist{grid-column:1/-1;padding-top:clamp(28px,3.4vw,48px);border-top:1px solid #3d7782}.hist .ht{font-size:clamp(23px,2.5vw,34px)}.hist>p{max-width:46em;margin-top:12px}.hist .o{color:#ffa27c}.hist .cap{color:#d6e8e8}
 .risk .btn{background:#fff;color:var(--ink);border-color:#fff}.risk .btn:hover{background:none;color:#fff}
 .risk.proj .in{grid-template-columns:1fr 1.35fr}
@@ -85,24 +86,21 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover
 /* the rest: only when motion.js runs (html.mo) */
 .band{overflow:clip}
 @media(hover:hover){.fr,.time>div,.dots i,.mx tbody tr:not(.g){transition:opacity .25s,transform .25s,background-color .25s}.fly:hover .fr:not(:hover){opacity:.4}.time:hover>div:not(.yrs):not(:hover){opacity:.35}.dots i:hover{transform:scale(1.14)}.mx tbody tr:not(.g):hover{background:#dcebea}.pl li{transition:transform .25s}.pl li:hover{transform:translateY(-3px)}.win{transition:transform .4s}.win:hover{transform:translateY(-5px)}}
-.mo .rv{opacity:0;transform:translateY(34px)}@media(min-width:900px){.mo .proj .txt>.rv{transform:translateX(-36px)}.mo .sql .txt>.rv{transform:translateX(36px)}.mo .ph h2.rv{transform:translateX(-48px)}.mo .pl .rv{transform:translateX(36px)}}.mo .win.rv{transform:translateY(56px) scale(.97)}
-.mo .rv.rv-on{opacity:1;transform:none!important;transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--w),transform .9s cubic-bezier(.16,.8,.24,1) var(--w)}
-.mo .gr:not(.gr-on) em,.mo figure.gr:not(.gr-on) b,.mo .bands.gr:not(.gr-on) b{opacity:0}
+.mo .rv{transform:translateY(26px)}@media(min-width:900px){.mo .proj .txt>.rv{transform:translateX(-36px)}.mo .sql .txt>.rv{transform:translateX(36px)}.mo .ph h2.rv{transform:translateX(-48px)}.mo .pl .rv{transform:translateX(36px)}}.mo .win.rv{transform:translateY(56px) scale(.97)}
+.mo .rv.rv-on{opacity:1;transform:none!important;transition:transform .9s cubic-bezier(.16,.8,.24,1) var(--w)}
 .mo .gr .fr i,.mo .gr.bands i,.mo .time.gr i{transform:scaleX(0);transform-origin:left}.mo .gr .fr .l i{transform-origin:right}
 .mo .gr.gr-on .fr i,.mo .gr-on.bands i,.mo .time.gr-on i{transform:none;transition:transform .95s cubic-bezier(.2,.75,.2,1) calc(var(--i,0)*90ms)}
 .mo .time.gr-on i{transition-delay:calc(var(--i,0)*230ms)}.mo .gr-on.bands i{transition-delay:calc(var(--i,0)*160ms)}
-.mo .time.gr span{opacity:0}.mo .time.gr-on span{opacity:1;transition:opacity .5s calc(var(--i,0)*230ms + 480ms)}
 .mo figure.gr .on{background:transparent}.mo figure.gr-on .on{background:var(--ink);transition:background-color .35s calc(var(--i)*55ms + 150ms)}
 .mo .gr.dots i,.mo tr.gr td i{transform:scale(0)}.mo .gr-on.dots i,.mo tr.gr-on td i{transform:none;transition:transform .5s cubic-bezier(.2,.8,.3,1) calc(var(--i)*32ms)}.mo tr.gr-on td i{transition-delay:calc(var(--i)*110ms + 120ms)}
-.mo .wd{opacity:.28;transition:opacity .45s}.mo .wd.lit{opacity:1}
 .bar{position:fixed;inset:0 0 auto;z-index:9;background:#0d2c37;color:#fff;transform:translateY(-102%);visibility:hidden;transition:transform .35s,visibility 0s .35s}.bar.show{transform:none;visibility:visible;transition:transform .35s}
 .bar nav{display:flex;justify-content:center;gap:0 clamp(12px,2.6vw,34px)}.bar a{padding:15px 2px 14px;font-weight:600;font-size:clamp(13.5px,3.7vw,16px);text-decoration:none;color:#c6dcdd;transition:color .2s}.bar a:hover,.bar a[aria-current]{color:#fff}.bar a[aria-current]{box-shadow:inset 0 -3px var(--mark)}
 .bar>i{display:block;height:3px;background:var(--mark);transform:scaleX(0);transform-origin:left}.mo{scroll-padding-top:52px}
 /* home page scenes: only when scroll.js runs (html.sc) */
-.sc .pin{position:sticky}.trk{min-width:0;width:100%}.sc .band{position:relative}.sc .txt{position:relative;z-index:1}
+.sc{overflow-anchor:none}.bar>i{transition:transform .25s ease-out}.sc .pin{position:sticky}.trk{min-width:0;width:100%}.sc .band{position:relative}.sc .txt{position:relative;z-index:1}
 .sc .time u{position:absolute;inset:-6px 0 0;pointer-events:none;text-decoration:none}.sc .time u::before{content:"";position:absolute;left:-1px;top:0;bottom:0;border-left:2px solid var(--slate)}.sc .time u b{position:absolute;bottom:-5px;left:0;transform:translateX(-50%);background:var(--slate);color:#fff;font-size:14px;line-height:1;padding:6px 9px;border-radius:4px}
-.sc .time i{transform-origin:left}.sc .jobs>li{transition:opacity .35s}.sc .exp .jobs>li{transition:none}.sc .jobs>li.dim{opacity:.22}
+.sc .time i{transform-origin:left}
 .sc .fr i,.sc .bands i{transform-origin:left;transition:none}.sc .fr .l i{transform-origin:right}.sc .win{transform-origin:50% 100%;transition:none}.sc .dots i{transition:background-color .3s}.sc .dots .wait{background:transparent}
-.sc .cells .dots{transform-origin:0 50%}.sc.mob .cells .dots{transform-origin:0 0}.sc .ph h2{transform-origin:0 50%}.sc .contact h2{transform-origin:0 50%}
+.sc .cells .dots{transform-origin:0 100%}.sc .pick figcaption,.sc .pick .note,.sc .cells .note{position:relative;z-index:1}.sc .ph h2{transform-origin:0 50%}.sc .contact h2{transform-origin:0 50%}
 .sc .sh{position:sticky;top:96px;align-self:start}.sc.mob .sh{position:static}
-@media print{.sc .band,.sc .trk{height:auto!important}.sc .pin,.sc .txt{position:static!important}.sc main *{opacity:1!important;transform:none!important}.sc .time u{display:none}.mo .rv,.mo .gr *,.mo .wd{opacity:1!important;transform:none!important}.bar{display:none}}
+@media print{.sc .band,.sc .trk{height:auto!important}.sc .pin,.sc .txt{position:static!important}.sc main *{opacity:1!important;transform:none!important}.sc .time u{display:none}.mo .rv,.mo .gr *{opacity:1!important;transform:none!important}.bar{display:none}}
