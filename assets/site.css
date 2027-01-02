@@ -98,4 +98,11 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover
 .bar{position:fixed;inset:0 0 auto;z-index:9;background:#0d2c37;color:#fff;transform:translateY(-102%);visibility:hidden;transition:transform .35s,visibility 0s .35s}.bar.show{transform:none;visibility:visible;transition:transform .35s}
 .bar nav{display:flex;justify-content:center;gap:0 clamp(12px,2.6vw,34px)}.bar a{padding:15px 2px 14px;font-weight:600;font-size:clamp(13.5px,3.7vw,16px);text-decoration:none;color:#c6dcdd;transition:color .2s}.bar a:hover,.bar a[aria-current]{color:#fff}.bar a[aria-current]{box-shadow:inset 0 -3px var(--mark)}
 .bar>i{display:block;height:3px;background:var(--mark);transform:scaleX(0);transform-origin:left}.mo{scroll-padding-top:52px}
-@media print{.mo .rv,.mo .gr *,.mo .wd{opacity:1!important;transform:none!important}.bar{display:none}}
+/* home page scenes: only when scroll.js runs (html.sc) */
+.sc .pin{position:sticky}.trk{min-width:0;width:100%}.sc .band{position:relative}.sc .txt{position:relative;z-index:1}
+.sc .time u{position:absolute;inset:-6px 0 0;pointer-events:none;text-decoration:none}.sc .time u::before{content:"";position:absolute;left:-1px;top:0;bottom:0;border-left:2px solid var(--slate)}.sc .time u b{position:absolute;bottom:-5px;left:0;transform:translateX(-50%);background:var(--slate);color:#fff;font-size:14px;line-height:1;padding:6px 9px;border-radius:4px}
+.sc .time i{transform-origin:left}.sc .jobs>li{transition:opacity .35s}.sc .exp .jobs>li{transition:none}.sc .jobs>li.dim{opacity:.22}
+.sc .fr i,.sc .bands i{transform-origin:left;transition:none}.sc .fr .l i{transform-origin:right}.sc .win{transform-origin:50% 100%;transition:none}.sc .dots i{transition:background-color .3s}.sc .dots .wait{background:transparent}
+.sc .cells .dots{transform-origin:0 50%}.sc.mob .cells .dots{transform-origin:0 0}.sc .ph h2{transform-origin:0 50%}.sc .contact h2{transform-origin:0 50%}
+.sc .sh{position:sticky;top:96px;align-self:start}.sc.mob .sh{position:static}
+@media print{.sc .band,.sc .trk{height:auto!important}.sc .pin,.sc .txt{position:static!important}.sc main *{opacity:1!important;transform:none!important}.sc .time u{display:none}.mo .rv,.mo .gr *,.mo .wd{opacity:1!important;transform:none!important}.bar{display:none}}
