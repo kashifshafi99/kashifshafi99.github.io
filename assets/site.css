@@ -79,3 +79,23 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover
 .mx{font-size:15px}.mx thead th{font-size:13.5px;padding:0 0 8px}.mx thead span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;display:inline-block}.mx thead th:first-child{width:40%}.mx thead th{width:10%}
 .time span{font-size:13px}.time .e:first-child span{left:auto!important;right:0;max-width:44%;white-space:normal;line-height:1.15}.yrs b{font-size:12px;padding-left:3px}.org span{display:block;margin-left:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* opening: plain CSS, so it starts with the first paint */
+@media(prefers-reduced-motion:no-preference){@keyframes up{from{opacity:0;transform:translateY(26px)}}.hero .me,.hero nav,.hero h1,.hero .tag,.hero .acts{animation:up .9s cubic-bezier(.16,.8,.24,1) backwards}.hero nav{animation-delay:.1s}.hero h1{animation-delay:.2s}.hero .tag{animation-delay:.32s}.hero .acts{animation-delay:.42s}}
+/* the rest: only when motion.js runs (html.mo) */
+.band{overflow:clip}
+@media(hover:hover){.fr,.time>div,.dots i,.mx tbody tr:not(.g){transition:opacity .25s,transform .25s,background-color .25s}.fly:hover .fr:not(:hover){opacity:.4}.time:hover>div:not(.yrs):not(:hover){opacity:.35}.dots i:hover{transform:scale(1.14)}.mx tbody tr:not(.g):hover{background:#dcebea}.pl li{transition:transform .25s}.pl li:hover{transform:translateY(-3px)}.win{transition:transform .4s}.win:hover{transform:translateY(-5px)}}
+.mo .rv{opacity:0;transform:translateY(34px)}@media(min-width:900px){.mo .proj .txt>.rv{transform:translateX(-36px)}.mo .sql .txt>.rv{transform:translateX(36px)}.mo .ph h2.rv{transform:translateX(-48px)}.mo .pl .rv{transform:translateX(36px)}}.mo .win.rv{transform:translateY(56px) scale(.97)}
+.mo .rv.rv-on{opacity:1;transform:none!important;transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--w),transform .9s cubic-bezier(.16,.8,.24,1) var(--w)}
+.mo .gr:not(.gr-on) em,.mo figure.gr:not(.gr-on) b,.mo .bands.gr:not(.gr-on) b{opacity:0}
+.mo .gr .fr i,.mo .gr.bands i,.mo .time.gr i{transform:scaleX(0);transform-origin:left}.mo .gr .fr .l i{transform-origin:right}
+.mo .gr.gr-on .fr i,.mo .gr-on.bands i,.mo .time.gr-on i{transform:none;transition:transform .95s cubic-bezier(.2,.75,.2,1) calc(var(--i,0)*90ms)}
+.mo .time.gr-on i{transition-delay:calc(var(--i,0)*230ms)}.mo .gr-on.bands i{transition-delay:calc(var(--i,0)*160ms)}
+.mo .time.gr span{opacity:0}.mo .time.gr-on span{opacity:1;transition:opacity .5s calc(var(--i,0)*230ms + 480ms)}
+.mo figure.gr .on{background:transparent}.mo figure.gr-on .on{background:var(--ink);transition:background-color .35s calc(var(--i)*55ms + 150ms)}
+.mo .gr.dots i,.mo tr.gr td i{transform:scale(0)}.mo .gr-on.dots i,.mo tr.gr-on td i{transform:none;transition:transform .5s cubic-bezier(.2,.8,.3,1) calc(var(--i)*32ms)}.mo tr.gr-on td i{transition-delay:calc(var(--i)*110ms + 120ms)}
+.mo .wd{opacity:.28;transition:opacity .45s}.mo .wd.lit{opacity:1}
+.bar{position:fixed;inset:0 0 auto;z-index:9;background:#0d2c37;color:#fff;transform:translateY(-102%);visibility:hidden;transition:transform .35s,visibility 0s .35s}.bar.show{transform:none;visibility:visible;transition:transform .35s}
+.bar nav{display:flex;justify-content:center;gap:0 clamp(12px,2.6vw,34px)}.bar a{padding:15px 2px 14px;font-weight:600;font-size:clamp(13.5px,3.7vw,16px);text-decoration:none;color:#c6dcdd;transition:color .2s}.bar a:hover,.bar a[aria-current]{color:#fff}.bar a[aria-current]{box-shadow:inset 0 -3px var(--mark)}
+.bar>i{display:block;height:3px;background:var(--mark);transform:scaleX(0);transform-origin:left}.mo{scroll-padding-top:52px}
+@media print{.mo .rv,.mo .gr *,.mo .wd{opacity:1!important;transform:none!important}.bar{display:none}}
