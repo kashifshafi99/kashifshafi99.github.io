@@ -5,7 +5,7 @@
 <title>Breast Cancer Classifier | Kashif Shafi</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A logistic regression model that flags likely-malignant breast masses from cell measurements.">
-<meta name="theme-color" content="#0d2c37">
+<meta name="theme-color" content="#0e222d">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Breast Cancer Classifier | Kashif Shafi">
 <meta property="og:description" content="A logistic regression model that flags likely-malignant breast masses from cell measurements.">
@@ -15,33 +15,31 @@
 <meta property="og:image:height" content="1260">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=7d2beccc">
+<link rel="stylesheet" href="assets/site.css?v=383e2c13">
 </head>
 <body id="top">
-<div class="page">
 <div class="rep bc"><header class="top"><a class="me" href="index.html">Kashif Shafi</a><nav><a href="index.html#experience">Experience</a><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a><a class="cv" href="Kashif-Shafi-Resume.pdf">Resume</a></nav></header>
 <div class="band"><div class="in"><div class="txt"><p class="field">Healthcare</p><h1>Breast Cancer Classifier</h1><p class="d">Can cell measurements show whether a breast mass is malignant?</p><ul class="files"><li><a href="https://github.com/kashifshafi99/breast-cancer-classifier">Code</a></li><li><a href="https://github.com/kashifshafi99/breast-cancer-classifier/blob/main/breast_cancer_logistic_regression.ipynb">Notebook</a></li><li><a href="https://doi.org/10.24432/C5DW2B">Data source</a></li></ul></div>
 <div class="viz cells"><div class="dots" style="--c:7" role="img" aria-label="42 circles, 39 filled and 3 open"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i></div><p class="note">Each circle is a malignant tumour the model had never seen. It caught 39. The 3 open circles were missed.</p></div></div></div></div>
-<main class="band body"><div class="in"><aside><nav aria-label="On this page"><a href="#the-question">The question</a><a href="#the-data">The data</a><a href="#the-approach">The approach</a><a href="#what-we-found">What we found</a><a href="#limits">Limits</a></nav></aside><div class="prose"><h2 id="the-question">The question</h2>
+<main class="band body"><div class="in"><div class="prose"><section class="sec"><h2 id="the-question">The question</h2><div>
 <p>Pathologists in busy labs review many samples a day, and a reliable screening aid could help them decide which to look at first. We wanted a model that misses as few cancers as possible, clearly beats guessing, and can be explained.</p>
-<h2 id="the-data">The data</h2>
+</div></section><section class="sec"><h2 id="the-data">The data</h2><div>
 <p>569 tissue samples from the <a href="https://doi.org/10.24432/C5DW2B">Breast Cancer Wisconsin (Diagnostic)</a> dataset: 62.7% benign and 37.3% malignant. Each sample has 10 average measurements of its cell nuclei, such as size, texture and shape.</p>
-<h2 id="the-approach">The approach</h2>
+</div></section><section class="sec"><h2 id="the-approach">The approach</h2><div>
 <ul class="plain"><li><strong>Held back 20% of the samples</strong> for a final test, keeping the same share of malignant cases.</li><li><strong>Trained a logistic regression model</strong> on scaled measurements, because its coefficients show what pushes a prediction towards malignant.</li><li><strong>Checked it with 5-fold cross-validation</strong>, scaling inside each fold so no information leaked in.</li></ul>
-<h2 id="what-we-found">What we found</h2>
+</div></section><section class="sec"><h2 id="what-we-found">What we found</h2><div>
 <div class="scroll"><table><thead><tr><th>Measure</th><th>Result</th></tr></thead><tbody><tr><td>Malignant tumours caught (recall)</td><td><strong>39 of 42 (92.9%)</strong></td></tr><tr><td>Test accuracy</td><td>93.0% (106 of 114)</td></tr><tr><td>Precision</td><td>88.6%</td></tr><tr><td>Cross-validation accuracy</td><td>94.1%</td></tr><tr><td>Baseline: always guess benign</td><td>63.2%</td></tr></tbody></table></div>
 <ul class="plain"><li><strong>Size and shape matter most.</strong> Larger nuclei with more concave points in their outline were the strongest signs of cancer, along with texture.</li><li><strong>Simpler works as well.</strong> Radius, perimeter and area overlap, and dropping two of them left the results unchanged.</li></ul>
 <div class="figs"><figure><img src="images/bc-features.png" alt="Histograms of four measurements for malignant and benign samples" /><figcaption>Malignant (M) and benign (B) samples compared.</figcaption></figure><figure><img src="images/bc-coefficients.png" alt="Bar chart of the model's coefficients" /><figcaption>What pushes a prediction towards malignant.</figcaption></figure></div>
-<h2 id="limits">Limits</h2>
+</div></section><section class="sec"><h2 id="limits">Limits</h2><div>
 <p>The model still missed 3 malignant tumours, so it is not ready for clinical use. All samples come from one clinic in the early 1990s, and the test set is small. This is an exploratory tool, not a replacement for a clinical assessment.</p>
-<p class="credit">Group project for DATA 601, Master of Data Science and Analytics, University of Calgary. Tools: Python (pandas, scikit-learn, matplotlib, seaborn).</p></div></div></main>
+<p class="credit">Group project for DATA 601, Master of Data Science and Analytics, University of Calgary. Tools: Python (pandas, scikit-learn, matplotlib, seaborn).</p></div></section></div></div></main>
 <a class="band next pump" href="pump-failure.html"><span class="in"><span>Next project</span><b>Pump Failure Early Warning</b></span></a>
-<section class="band contact" id="contact"><div class="in">
+<section class="band contact" id="contact"><div class="in"><div>
 <h2>Interested in collaborating?</h2>
 <p>I'm open to part-time roles and Summer 2027 internships in energy analytics, data science and AI.</p>
-<a class="mail" href="mailto:kashif.shafi@ucalgary.ca">kashif.shafi@ucalgary.ca</a>
+</div><div><a class="mail" href="mailto:kashif.shafi@ucalgary.ca">kashif.shafi@ucalgary.ca</a>
 <ul class="files"><li><a href="Kashif-Shafi-Resume.pdf">Resume (PDF)</a></li><li><a href="https://www.linkedin.com/in/kashif-shafi">LinkedIn</a></li><li><a href="https://github.com/kashifshafi99">GitHub</a></li></ul>
-<p class="end">© Kashif Shafi</p></div></section>
-</div>
+</div><p class="end">© Kashif Shafi</p></div></section>
 </body>
 </html>
